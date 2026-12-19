@@ -1,0 +1,73 @@
+DRPACK Installer - End User License Agreement (EULA)
+====================================================
+
+Copyright (c) 2026 Kabeer Khan (KabeerVerse). All rights reserved.
+Website: https://kabeerverse.in
+
+DRPACK Installer is proprietary software. By downloading, installing, or using
+DRPACK Installer, you agree to the terms of this Agreement. If you do not
+agree, do not install or use this software.
+
+----------------------------------------
+1. License Grant
+----------------------------------------
+KabeerVerse grants you a personal, non-exclusive, non-transferable, revocable
+license to install and use DRPACK Installer on Windows and macOS for your
+personal or commercial DaVinci Resolve projects.
+
+----------------------------------------
+2. Restrictions (What You May Not Do)
+----------------------------------------
+You may not do any of the following:
+(a) Resell, rebrand, repackage, or redistribute DRPACK Installer or its
+    installer binaries, in whole or in part, as your own software.
+(b) Bypass, patch, disable, or tamper with package encryption, creator lock
+    protections, or any security mechanism in the software.
+(c) Decompile, disassemble, unpack, or reverse engineer any binary, executable,
+    or bundled asset of DRPACK Installer, except where expressly permitted by
+    mandatory law.
+(d) Upload, feed, or input DRPACK Installer, its program files, installers,
+    binaries, or assets into any AI / machine learning system, LLM, coding
+    assistant, or agent for analysis, extraction, reverse engineering, or
+    recreation.
+(e) Use DRPACK Installer, its files, outputs, or behavior with or without AI
+    tools to build, clone, approximate, or train a product that copies its
+    features, interface, or workflows.
+(f) Claim ownership of DRPACK Installer or remove any copyright or license
+    notices embedded within the software.
+
+----------------------------------------
+3. Local Operation & Privacy
+----------------------------------------
+DRPACK Installer processes all .drpack creation, inspection, encryption, and
+installation strictly locally on your computer. Your DaVinci Resolve projects,
+templates, presets, and passwords never leave your device. The app only
+connects externally when fetching the optional public KabeerVerse YouTube
+playlist feed or when you explicitly open an external link.
+
+----------------------------------------
+4. Disclaimer & Limitation of Liability
+----------------------------------------
+DRPACK Installer is provided "AS IS", without warranty of any kind, express or
+implied. To the maximum extent permitted by law, KabeerVerse shall not be liable
+for any lost work, data, profits, or indirect damages arising from the use or
+inability to use this software.
+
+----------------------------------------
+5. Termination
+----------------------------------------
+This license terminates immediately without notice if you violate Section 2.
+Upon termination, you must stop using and delete all copies of DRPACK Installer.
+
+----------------------------------------
+6. Third-Party Components
+----------------------------------------
+DRPACK Installer uses third-party open-source runtime libraries under their
+respective permissive licenses. Those licenses apply solely to their respective
+components and do not grant any rights to the proprietary code or assets of
+DRPACK Installer.
+
+----------------------------------------
+7. Support & Contact
+----------------------------------------
+For support or licensing questions, visit: https://kabeerverse.in
